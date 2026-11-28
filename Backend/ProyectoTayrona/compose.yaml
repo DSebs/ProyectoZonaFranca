@@ -46,16 +46,17 @@ services:
       MAIL_PORT: ${MAIL_PORT:-587}
       MAIL_USERNAME: ${MAIL_USERNAME:-}
       MAIL_PASSWORD_FILE: /run/secrets/mail_password
-      MAIL_FROM: ${MAIL_FROM:-noreply@zonafranca.com}
+      MAIL_FROM: ${MAIL_FROM:-noreply@citasfacil.com}
       MAIL_ENABLED: ${MAIL_ENABLED:-true}
       
       # Información de la empresa
-      EMPRESA_NOMBRE: ${EMPRESA_NOMBRE:-Zona Franca}
+      EMPRESA_NOMBRE: ${EMPRESA_NOMBRE:-Citas Fácil}
       EMPRESA_TELEFONO: ${EMPRESA_TELEFONO:-}
       EMPRESA_DIRECCION: ${EMPRESA_DIRECCION:-}
       
       # Seguridad
       ADMIN_PASSWORD_FILE: /run/secrets/admin_password
+      JWT_SECRET_KEY: ${JWT_SECRET_KEY:?Set JWT_SECRET_KEY in your environment}
       
       # Spring profiles
       SPRING_PROFILES_ACTIVE: ${SPRING_PROFILES_ACTIVE:-docker}
